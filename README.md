@@ -2,6 +2,8 @@
 
 **[打开在线资料库](https://jiahm.github.io/harness-engineering-summit-2026/)**　·　[按内容查找](全天内容索引.md)　·　[实拍相册](https://jiahm.github.io/harness-engineering-summit-2026/实拍相册.html)　·　[官方 PDF](官方课件/)　·　[素材对照](素材对照.csv)
 
+**[阿牛成长日记 · 九篇大会手记](https://jiahm.github.io/harness-engineering-summit-2026/notes/)**　·　[从第一篇读起](https://jiahm.github.io/harness-engineering-summit-2026/notes/01/)　·　[九篇连读](https://jiahm.github.io/harness-engineering-summit-2026/notes/all/)
+
 ## 免责声明
 
 **免责声明**　资料由参会者个人整理，不代表主办方、讲者或其所在机构的立场。大会议程将杜江洋（微博）和王冠博（万格智元）的两场分享标为「不公开」。万格智元现场标题页另有保密标记。本站未核实这两场的公开传播授权，免责声明不能替代授权。
